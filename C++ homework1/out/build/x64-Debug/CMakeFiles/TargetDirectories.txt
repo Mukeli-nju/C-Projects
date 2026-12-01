@@ -1,0 +1,5 @@
+C:/Users/admin/source/repos/C++作业1/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/admin/source/repos/C++作业1/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/admin/source/repos/C++作业1/out/build/x64-Debug/C++作业1/CMakeFiles/CMakeTarget.dir
+C:/Users/admin/source/repos/C++作业1/out/build/x64-Debug/C++作业1/CMakeFiles/edit_cache.dir
+C:/Users/admin/source/repos/C++作业1/out/build/x64-Debug/C++作业1/CMakeFiles/rebuild_cache.dir
